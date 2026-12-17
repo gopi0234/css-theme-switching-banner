@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delivery themes</title>
+<link rel="stylesheet" href="dist/doordash.css">
+<link rel="stylesheet" href="dist/instacart.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<main>
+  <nav aria-label="Select theme">
+    <button value="doordash" aria-pressed="true">DoorDash</button>
+    <button value="instacart" aria-pressed="false">Instacart</button>
+  </nav>
+  <section class="banner doordash">
+    <strong aria-live="polite">DoorDash</strong>
+    <h1>Save $4.99 today</h1>
+    <p>Join to get a $0 delivery fee on this order.</p>
+    <p class="fees">Delivery fee <del>$4.99</del> <b>$0.00</b></p>
+    <button id="preview" aria-expanded="false" aria-controls="details">Join DashPass</button>
+    <p id="details" hidden>Membership preview only. No enrollment or charge will be made.</p>
+  </section>
+</main>
+</body>
+</html>

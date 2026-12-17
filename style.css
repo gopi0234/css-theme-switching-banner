@@ -1,0 +1,15 @@
+body { margin:0; min-height:100vh; display:grid; place-items:center; background:#f6f6f4; font: 1rem/1.5 system-ui,sans-serif }
+main { width:min(92vw,760px); margin:32px auto }
+nav { display:flex; justify-content:center; gap:6px; margin-bottom:24px }
+button { border:0; cursor:pointer; border-radius:40px; padding:12px 20px; font:inherit; font-weight:700 }
+[aria-pressed=true] { background:#222; color:white }
+.banner { background:var(--banner-background); color:var(--banner-text); border-top:6px solid var(--banner-accent); padding:clamp(22px,6vw,64px); border-radius:28px }
+strong { color:var(--banner-heading); font-size:1.35rem; letter-spacing:-.04em }
+h1 { color:var(--banner-heading); font-size:clamp(30px,6vw,66px); letter-spacing:-.055em; line-height:1.04; margin:28px 0 16px }
+p { max-width:38ch; margin:0 0 28px }
+#preview { background:var(--cta-background); color:var(--cta-text) }
+del { color:var(--fee-original-text); margin:0 10px }
+b { color:var(--fee-new-text) }
+.fees { font-size:1.2rem }
+#details { margin:18px 0 0 }
+button:hover { text-decoration:underline }
